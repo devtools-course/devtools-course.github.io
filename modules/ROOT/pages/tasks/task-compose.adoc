@@ -1,0 +1,5 @@
+= Docker Compose
+:page-readme:
+:page-repo: https://github.com/devtools-course/task-compose
+
+include::https://raw.githubusercontent.com/devtools-course/task-compose/refs/heads/compose/compose/README.adoc[]
