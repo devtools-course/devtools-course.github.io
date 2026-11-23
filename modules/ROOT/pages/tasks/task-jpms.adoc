@@ -1,0 +1,5 @@
+= Project Jigsaw
+:page-readme:
+:page-repo: https://github.com/devtools-course/task-jpms
+
+include::https://raw.githubusercontent.com/devtools-course/task-jpms/refs/heads/jpms/jpms/README.adoc[]

@@ -68,3 +68,4 @@
 * xref:tasks/task-maven.adoc[]
 * xref:tasks/task-cmake.adoc[]
 * xref:tasks/task-make.adoc[]
+* xref:tasks/task-jpms.adoc[]
