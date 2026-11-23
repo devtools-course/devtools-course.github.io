@@ -22,7 +22,7 @@ image::lecs/{number}.png[width=10%]
 
 == Slides
 ++++
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSwwJ_3tzsfCjmgnps_NrZ94lYjxTen4gfqaGtL0ERcYtICPg-0lSqWuNr0XuIADuXdNj5vfmdAZ7KE/pub?start=false&loop=false&delayms=3000" style="width: 100%; aspect-ratio: 10/6; border: none; margin-top: 2em" allowfullscreen></iframe>
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSwwJ_3tzsfCjmgnps_NrZ94lYjxTen4gfqaGtL0ERcYtICPg-0lSqWuNr0XuIADuXdNj5vfmdAZ7KE/pubembed?start=false&loop=false&delayms=3000" style="width: 100%; aspect-ratio: 10/6; border: none; margin-top: 2em" allowfullscreen></iframe>
 ++++
 
 https://docs.google.com/presentation/d/1UEngfKlDoW6ik6zjrz8bwD6ABYvpv7uuWzLAlJ713Uc/edit?usp=sharing[Google Slides]

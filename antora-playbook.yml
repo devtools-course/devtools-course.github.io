@@ -40,6 +40,7 @@ antora:
         - kotlin
         - properties
         - cmake
+        - go
 
     - require: '@antora/lunr-extension'
       languages: [en, ru]
