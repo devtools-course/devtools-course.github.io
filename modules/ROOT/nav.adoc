@@ -70,3 +70,4 @@
 * xref:tasks/task-make.adoc[]
 * xref:tasks/task-jpms.adoc[]
 * xref:tasks/task-docker.adoc[]
+* xref:tasks/task-compose.adoc[]
