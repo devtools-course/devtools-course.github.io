@@ -1,0 +1,5 @@
+= GitLab Pages
+:page-readme:
+:page-repo: https://github.com/devtools-course/task-pages
+
+include::https://raw.githubusercontent.com/devtools-course/task-pages/refs/heads/main/README.adoc[]

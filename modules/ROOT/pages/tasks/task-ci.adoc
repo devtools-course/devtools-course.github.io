@@ -1,0 +1,5 @@
+= CI
+:page-readme:
+:page-repo: https://github.com/devtools-course/task-ci
+
+include::https://raw.githubusercontent.com/devtools-course/task-ci/refs/heads/main/README.adoc[]

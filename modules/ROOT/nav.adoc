@@ -71,3 +71,5 @@
 * xref:tasks/task-jpms.adoc[]
 * xref:tasks/task-docker.adoc[]
 * xref:tasks/task-compose.adoc[]
+* xref:tasks/task-ci.adoc[]
+* xref:tasks/task-pages.adoc[]
