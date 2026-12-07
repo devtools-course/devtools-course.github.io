@@ -1,0 +1,46 @@
+:number: 13
+= Seminar {number}
+
+:brief: CI. GitLab runners. DIND & DOOD. GL Container Registry.
+:description: DevTools: Seminar {number}. {brief}
+
+image::lecs/{number}.png[width=10%]
+
+{empty} +
+
+> {brief}
+
+== Slides
+++++
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTSL_qHULcwcIYz6zfLccl7CfXzGNrILDz2lsvcz_grzHljP10BGj6Yxfn0bO31vCz2m2kcbl_3__4N/pubembed?start=false&loop=false&delayms=3000" style="width: 100%; aspect-ratio: 10/6; border: none; margin-top: 2em" allowfullscreen></iframe>
+++++
+
+https://docs.google.com/presentation/d/1DX3xhhOEB7tLIKWpZZxBQhKjn91p1G_LbeIHINTDps8/edit?usp=sharing[Google Slides]
+
+== Task
+
+Build a docker image and push it to the GLCR.
+
+[%collapsible]
+.Solution (.gitlab-ci.yml)
+====
+[,yaml]
+----
+stages:
+  - build
+
+docker-build:
+  stage: build
+  image: docker
+  services:
+    - docker:dind
+  tags:
+    - mytag
+  variables:
+    IMAGE: $CI_REGISTRY_IMAGE/sem
+  script:
+    - docker build -t $IMAGE .
+    - echo "$CI_REGISTRY_PASSWORD" | docker login "$CI_REGISTRY" -u "$CI_REGISTRY_USER" --password-stdin
+    - docker push $IMAGE
+----
+====

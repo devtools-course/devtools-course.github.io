@@ -1,0 +1,30 @@
+:number: 12
+= Lecture {number}
+:brief: Docker. Networks. Ports. Volumes. Buildx plugin.
+:description: DevTools: Lecture {number}. {brief}
+
+image::lecs/{number}.png[width=10%]
+
+{empty} +
+
+
+> {brief}
+
+// == Video
+//
+// [TIP.todo]
+// ====
+// To be published..
+// ====
+// ++++
+// <iframe src="https://www.youtube.com/embed/p5FfbBuEBs8" style="width: 100%; aspect-ratio: 10/6; border: none; margin-top: 2em" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+// ++++
+
+== Slides
+++++
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vScJM_J3J68hwB1xvcOSr1YtZ_8CsEpP-6Meo_A0Vg43g1fhLy4yXLbN7hKssXRk_CFq2iukKnoDBOm/pubembed?start=false&loop=false&delayms=3000" style="width: 100%; aspect-ratio: 10/6; border: none; margin-top: 2em" allowfullscreen></iframe>
+++++
+
+https://docs.google.com/presentation/d/1QJHK9ss6NEskMFUevIEucD1yP7tXnzXiffo1gip6MW4/edit?usp=sharing[Google Slides]
+
+// https://gitlab.com/ygdrasil/devtools/lectures/-/tree/main/l6?ref_type=heads[Code]

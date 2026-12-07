@@ -25,7 +25,9 @@
 ** xref:lecs/lec10-java.adoc[Lecture 10 (Java)]
 ** xref:lecs/lec10-cpp.adoc[Lecture 10 (CPP)]
 * xref:lecs/lec11.adoc[]
-// * _To be published_
+* xref:lecs/lec12.adoc[]
+* xref:lecs/lec13.adoc[]
+* xref:lecs/lec14.adoc[]
 
 .xref:sems.adoc[Seminars]
 * xref:sems/sem0.adoc[]
@@ -48,9 +50,12 @@
 ** xref:sems/sem10-java.adoc[Seminar 10 (Java)]
 ** xref:sems/sem10-cpp.adoc[Seminar 10 (CPP)]
 * xref:sems/sem11.adoc[]
-// * _To be published_
+* xref:sems/sem12.adoc[]
+* xref:sems/sem13.adoc[]
 
-.xref:hws.adoc[Assignments]
+
+// .xref:hws.adoc[Assignments]
+.Assignments
 * xref:tasks/task-zero.adoc[]
 * xref:tasks/task-git-ess.adoc[]
 * xref:tasks/task-git-ad.adoc[]

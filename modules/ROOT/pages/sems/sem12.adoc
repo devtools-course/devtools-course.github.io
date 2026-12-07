@@ -1,0 +1,20 @@
+:number: 12
+= Seminar {number}
+
+:brief: Docker. Compose plugin.
+:description: DevTools: Seminar {number}. {brief}
+
+image::lecs/{number}.png[width=10%]
+
+{empty} +
+
+> {brief}
+
+== Slides
+++++
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRw-Mp_jU9Mo353SSO76TsIOMa4i130PFSPB_5al8wC1P0kqhNcxPbnqSfuuSKy5XutQrGZc5qQ_mii/pubembed?start=false&loop=false&delayms=3000" style="width: 100%; aspect-ratio: 10/6; border: none; margin-top: 2em" allowfullscreen></iframe>
+++++
+
+https://docs.google.com/presentation/d/1FZ_VE9QVkElbeg3BmJRkiVWZeiQeoKoiCT2lDg2KNyk/edit?usp=sharing[Google Slides]
+
+// https://gitlab.com/ygdrasil/devtools/lectures/-/tree/main/s6?ref_type=heads[Code]
